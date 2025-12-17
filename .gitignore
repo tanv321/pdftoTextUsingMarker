@@ -64,3 +64,4 @@ tmp/
 *.txt
 
 *.md
+!README.md
