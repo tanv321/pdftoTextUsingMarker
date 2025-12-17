@@ -1,0 +1,66 @@
+# API Keys and Environment Variables
+.env
+.env.local
+*.key
+config.py
+secrets.json
+
+# Virtual Environment
+myenv/
+venv/
+env/
+ENV/
+*.venv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Media Files
+*.mp3
+*.mp4
+*.wav
+*.webm
+*.avi
+*.mov
+*.flv
+
+# Document Files
+*.pdf
+*.epub
+*.mobi
+*.doc
+*.docx
+
+# Data Files
+*.csv
+*.json
+*.xlsx
+*.xls
+*.db
+*.sqlite
+
+# IDE and Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+
+*.txt
+
+*.md
